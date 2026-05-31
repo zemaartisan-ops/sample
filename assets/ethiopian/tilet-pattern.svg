@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <pattern id="tilet" width="240" height="240" patternUnits="userSpaceOnUse">
+      <!-- Modern tilet  chevron bands, diamond crosses, triangular teeth -->
+      <rect width="240" height="240" fill="none"/>
+
+      <!-- Top chevron band (tilet ( zigzag) -->
+      <path d="M0 28 L20 12 L40 28 L60 12 L80 28 L100 12 L120 28 L140 12 L160 28 L180 12 L200 28 L220 12 L240 28"
+            fill="none" stroke="#C4A052" stroke-width="1.4" opacity="0.55"/>
+      <path d="M0 36 L20 20 L40 36 L60 20 L80 36 L100 20 L120 36 L140 20 L160 36 L180 20 L200 36 L220 20 L240 36"
+            fill="none" stroke="#E8D4A8" stroke-width="0.8" opacity="0.45"/>
+
+      <!-- Bottom chevron band -->
+      <path d="M0 212 L20 228 L40 212 L60 228 L80 212 L100 228 L120 212 L140 228 L160 212 L180 228 L200 212 L220 228 L240 212"
+            fill="none" stroke="#C4A052" stroke-width="1.4" opacity="0.55"/>
+      <path d="M0 204 L20 220 L40 204 L60 220 L80 204 L100 220 L120 204 L140 220 L160 204 L180 220 L200 204 L220 220 L240 204"
+            fill="none" stroke="#E8D4A8" stroke-width="0.8" opacity="0.45"/>
+
+      <!-- Side triangular teeth -->
+      <path d="M12 0 L24 24 L0 24 Z" fill="#078930" fill-opacity="0.08" stroke="#078930" stroke-opacity="0.25" stroke-width="0.8"/>
+      <path d="M228 0 L240 24 L216 24 Z" fill="#DA121A" fill-opacity="0.07" stroke="#DA121A" stroke-opacity="0.22" stroke-width="0.8"/>
+      <path d="M12 240 L0 216 L24 216 Z" fill="#FCDD09" fill-opacity="0.1" stroke="#FCDD09" stroke-opacity="0.3" stroke-width="0.8"/>
+      <path d="M228 240 L216 216 L240 216 Z" fill="#078930" fill-opacity="0.08" stroke="#078930" stroke-opacity="0.25" stroke-width="0.8"/>
+
+      <!-- Central diamond cross motif (classic tilet) -->
+      <g transform="translate(120 120)">
+        <path d="M0 -52 L52 0 L0 52 L-52 0 Z" fill="none" stroke="#C4A052" stroke-width="1.6" opacity="0.5"/>
+        <path d="M0 -36 L36 0 L0 36 L-36 0 Z" fill="#E8D4A8" fill-opacity="0.12" stroke="#B8934A" stroke-width="1" opacity="0.45"/>
+        <path d="M0 -52 V52 M-52 0 H52" stroke="#C4A052" stroke-width="1" opacity="0.35"/>
+        <path d="M-18 -18 L18 18 M18 -18 L-18 18" stroke="#9A7A3C" stroke-width="0.9" opacity="0.35"/>
+        <circle r="6" fill="none" stroke="#C4A052" stroke-width="1" opacity="0.4"/>
+      </g>
+
+      <!-- Corner lozenges -->
+      <g opacity="0.4">
+        <path d="M48 48 L60 60 L48 72 L36 60 Z" fill="none" stroke="#C4A052" stroke-width="1"/>
+        <path d="M192 48 L204 60 L192 72 L180 60 Z" fill="none" stroke="#C4A052" stroke-width="1"/>
+        <path d="M48 192 L60 204 L48 216 L36 204 Z" fill="none" stroke="#C4A052" stroke-width="1"/>
+        <path d="M192 192 L204 204 L192 216 L180 204 Z" fill="none" stroke="#C4A052" stroke-width="1"/>
+      </g>
+
+      <!-- Horizontal thread lines (embroidery stitch feel) -->
+      <line x1="24" y1="120" x2="96" y2="120" stroke="#D4B872" stroke-width="0.6" opacity="0.3"/>
+      <line x1="144" y1="120" x2="216" y2="120" stroke="#D4B872" stroke-width="0.6" opacity="0.3"/>
+      <line x1="120" y1="48" x2="120" y2="96" stroke="#D4B872" stroke-width="0.6" opacity="0.3"/>
+      <line x1="120" y1="144" x2="120" y2="192" stroke="#D4B872" stroke-width="0.6" opacity="0.3"/>
+
+      <!-- Micro crosses in grid -->
+      <g stroke="#C4A052" stroke-width="0.7" opacity="0.22">
+        <path d="M72 72 V84 M66 78 H78"/>
+        <path d="M168 72 V84 M162 78 H174"/>
+        <path d="M72 168 V180 M66 174 H78"/>
+        <path d="M168 168 V180 M162 174 H174"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="url(#tilet)"/>
+</svg>

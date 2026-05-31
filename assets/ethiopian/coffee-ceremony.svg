@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none">
+  <ellipse cx="200" cy="300" rx="140" ry="18" fill="#C4A052" opacity="0.12"/>
+  <path d="M155 280 Q200 250 245 280" stroke="#9A7A3C" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M170 260 Q200 220 230 260" stroke="#C4A052" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+  <path d="M185 240 Q200 200 215 240" stroke="#E8D4A8" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+  <!-- Jebena -->
+  <path d="M175 275 C165 220 185 140 200 120 C215 140 235 220 225 275 Z" fill="#F5EDE0" stroke="#B8934A" stroke-width="2"/>
+  <path d="M192 120 C188 100 200 88 212 95 C218 105 210 118 200 120 Z" fill="#E8D4A8" stroke="#B8934A" stroke-width="1.5"/>
+  <ellipse cx="200" cy="275" rx="28" ry="8" fill="#E8D4A8" stroke="#B8934A" stroke-width="1.5"/>
+  <path d="M228 200 C250 195 265 210 258 230 C248 248 228 240 225 220" fill="#F5EDE0" stroke="#B8934A" stroke-width="2"/>
+  <!-- Tray & cups -->
+  <ellipse cx="200" cy="290" rx="72" ry="10" fill="#FAF6EE" stroke="#C4A052" stroke-width="2"/>
+  <path d="M130 285 L270 285" stroke="#D4B872" stroke-width="1"/>
+  <path d="M155 285 L155 265 C155 252 165 245 175 248 L175 285" fill="#FDFBF7" stroke="#B8934A" stroke-width="1.5"/>
+  <path d="M185 285 L185 262 C185 250 195 244 205 247 L205 285" fill="#FDFBF7" stroke="#B8934A" stroke-width="1.5"/>
+  <path d="M215 285 L215 262 C215 250 225 244 235 247 L235 285" fill="#FDFBF7" stroke="#B8934A" stroke-width="1.5"/>
+  <!-- Meskel daisy accent -->
+  <circle cx="320" cy="100" r="28" fill="#FCDD09" opacity="0.25"/>
+  <circle cx="320" cy="100" r="14" fill="#078930" opacity="0.2"/>
+  <g stroke="#C4A052" stroke-width="1.5" opacity="0.4">
+    <line x1="320" y1="68" x2="320" y2="132"/>
+    <line x1="288" y1="100" x2="352" y2="100"/>
+    <line x1="297" y1="77" x2="343" y2="123"/>
+    <line x1="297" y1="123" x2="343" y2="77"/>
+  </g>
+</svg>
